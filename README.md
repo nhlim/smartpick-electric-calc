@@ -52,6 +52,15 @@ make_og.py   OG 이미지 생성 스크립트 (Pillow)
 Cloudflare Pages — GitHub `nhlim/smartpick-electric-calc` 저장소 main 브랜치 연결,
 프레임워크 프리셋 없음 / 빌드 명령 없음 / 출력 디렉터리 `/`.
 정적 파일만 있으므로 push 하면 자동 재배포됩니다.
+Cloudflare GitHub 앱은 이 저장소 1개에만 설치했습니다.
+
+## 검증 (2026-11-29)
+
+- 라이브 응답: `/` 200 text/html, `og.png` 200, `robots.txt` 200, `sitemap.xml` 200
+- 계산 검증: 350kWh 70,640원(기본+전력량 57,790원), 400kWh 83,530원 — 공개 요금표와 일치
+- 동작 검증: 프리셋(180/260/350)·가전 선택·직접 입력(W)·사용시간 슬라이더·사용일수·내역 펼치기 모두 정상,
+  콘솔 오류·경고 0건, 외부 리소스 요청 0건(전부 인라인)
+- 반응형: 345·375·753px 폭에서 가로 스크롤 없음(`scrollWidth == clientWidth`)
 
 ## 라이선스
 
