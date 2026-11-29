@@ -694,7 +694,10 @@
     var less = calc(baseKwh + (w * Math.max(h - 1, 0) * d) / 1000);
     var save = after.total - less.total;
     el.tip.className = 'tip';
-    if (t1 > t0){
+    if (totalKwh > 1000){
+      el.tip.className = 'tip warn';
+      el.tipText.innerHTML = '합계가 <b>1,000kWh</b>를 넘었습니다. 12~2월에는 1,000kWh 초과분에 슈퍼유저 요금(736.2원/kWh)이 따로 붙어 실제 고지서는 이보다 더 나올 수 있어요.'; 
+    } else if (t1 > t0){
       el.tip.className = 'tip warn';
       el.tipText.innerHTML = '누진 단계를 넘어서면 기본요금까지 올라갑니다. 하루 1시간만 줄여도 월 <b>' +
         won(Math.max(save, 0)) + '원</b> 아낄 수 있어요.';
