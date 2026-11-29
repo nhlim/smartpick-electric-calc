@@ -449,11 +449,11 @@
     <div class="res-body">
       <div class="bars" aria-hidden="true">
         <div class="bar-row before">
-          <div class="bar-top"><span>지금 (350kWh)</span><b id="barBeforeVal">70,640원</b></div>
+          <div class="bar-top"><span id="barBeforeLabel">지금 (350kWh)</span><b id="barBeforeVal">70,640원</b></div>
           <div class="bar"><i id="barBefore" style="width:100%"></i></div>
         </div>
         <div class="bar-row after">
-          <div class="bar-top"><span>가전 추가 후 (410kWh)</span><b id="barAfterVal">93,570원</b></div>
+          <div class="bar-top"><span id="barAfterLabel">가전 추가 후 (410kWh)</span><b id="barAfterVal">93,570원</b></div>
           <div class="bar"><i id="barAfter" style="width:100%"></i></div>
         </div>
       </div>
@@ -615,6 +615,7 @@
     addedKwh: $('addedKwh'), totalKwh: $('totalKwh'),
     addedCost: $('addedCost'), resSub: $('resSub'), tierBadge: $('tierBadge'),
     barBefore: $('barBefore'), barAfter: $('barAfter'),
+    barBeforeLabel: $('barBeforeLabel'), barAfterLabel: $('barAfterLabel'),
     barBeforeVal: $('barBeforeVal'), barAfterVal: $('barAfterVal'),
     statBefore: $('statBefore'), statAfter: $('statAfter'), statAdd: $('statAdd'),
     tip: $('tip'), tipText: $('tipText'), breakdownBody: $('breakdownBody'),
@@ -672,6 +673,8 @@
     var max = Math.max(before.total, after.total, 1);
     el.barBefore.style.width = Math.max(before.total / max * 100, 2) + '%';
     el.barAfter.style.width  = Math.max(after.total / max * 100, 2) + '%';
+    el.barBeforeLabel.textContent = '지금 (' + fmtKwh(baseKwh) + 'kWh)';
+    el.barAfterLabel.textContent = '가전 추가 후 (' + fmtKwh(totalKwh) + 'kWh)';
     el.barBeforeVal.textContent = wonU(before.total);
     el.barAfterVal.textContent  = wonU(after.total);
     el.statBefore.textContent = wonU(before.total);
