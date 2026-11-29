@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>겨울 전기요금 계산기 | 보조난방 가전 전기세·누진제 계산 (2026년 요금)</title>
+<meta name="description" content="평소 전력 사용량에 겨울 보조난방 가전(전기요·카본히터·온풍기·가습기)을 더하면 전기요금이 얼마나 오를까? 2026년 한전 주택용 저압 누진제(200·400kWh)와 기후환경요금·연료비조정요금·부가세·전력산업기반기금까지 반영해 추가되는 실제 요금과 누진 단계 변화를 바로 계산합니다.">
+<meta name="keywords" content="전기요금 계산기, 겨울 전기요금, 누진제 계산, 온풍기 전기세, 전기요 전기세, 가습기 전기세, 주택용 저압, 한전 전기요금, 2026 전기요금, 보조난방">
+<meta name="author" content="스마트픽 생활연구소">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://smartpick-electric-calc.pages.dev/">
+<meta name="theme-color" content="#0d2a4a">
+<meta name="format-detection" content="telephone=no">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="스마트픽 생활연구소">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="겨울 전기요금 계산기｜보조난방 가전 더하면 전기세 얼마나 오를까?">
+<meta property="og:description" content="평소 사용량에 온풍기·전기요·가습기를 더했을 때 늘어나는 실제 전기요금과 누진 단계 변화를 2026년 한전 주택용 저압 요금 기준으로 계산합니다.">
+<meta property="og:url" content="https://smartpick-electric-calc.pages.dev/">
+<meta property="og:image" content="https://smartpick-electric-calc.pages.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="겨울 전기요금 계산기 미리보기 이미지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="겨울 전기요금 계산기｜보조난방 가전 전기세 계산">
+<meta name="twitter:description" content="온풍기·전기요·가습기를 더하면 전기요금이 얼마나 오를까? 누진 단계 변화까지 한 번에 계산.">
+<meta name="twitter:image" content="https://smartpick-electric-calc.pages.dev/og.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2a4a'/%3E%3Cpath d='M36 8 20 36h12l-4 20 16-28H32z' fill='%23ffb020'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2a4a'/%3E%3Cpath d='M36 8 20 36h12l-4 20 16-28H32z' fill='%23ffb020'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "겨울 전기요금 계산기",
+      "url": "https://smartpick-electric-calc.pages.dev/",
+      "description": "평소 월 전력 사용량에 겨울 보조난방 가전을 더했을 때 늘어나는 전기요금과 누진 단계 변화를 2026년 한국전력 주택용 저압 요금 기준으로 계산하는 무료 계산기입니다.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": { "@type": "Organization", "name": "스마트픽 생활연구소", "url": "https://blog.naver.com/smartpickkr" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "온풍기 1,800W를 하루 4시간 한 달 쓰면 전기요금이 얼마나 오르나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사용량은 1,800W × 4시간 × 30일 = 216kWh입니다. 이미 2단계(201~400kWh) 구간이라면 추가분 대부분에 214.6원/kWh와 기후환경·연료비조정·부가세·기금이 붙어 약 7만 원 안팎이 오릅니다. 3단계로 넘어가면 kWh당 307.3원과 기본요금 7,300원이 적용돼 차이가 더 커지므로, 위 계산기에서 평소 사용량을 넣어 정확히 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "누진제는 전체 사용량에 3단계 단가가 매겨지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 전력량요금은 구간별로 나눠 계산합니다. 400kWh를 쓰면 처음 200kWh는 120.0원, 나머지 200kWh는 214.6원이 적용됩니다. 다만 기본요금은 그 달 사용량이 속한 단계의 금액(910·1,600·7,300원) 하나가 붙기 때문에, 400kWh를 1kWh 넘기면 기본요금이 1,600원에서 7,300원으로 뛰어 체감 인상이 큽니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "가열식 가습기와 초음파 가습기는 전기요금 차이가 큰가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "큽니다. 가열식은 300~600W로 히터로 물을 끓이고, 초음파식은 25~60W 수준입니다. 400W 가열식 가습기를 하루 8시간 한 달 쓰면 96kWh로, 2단계 기준 약 3만 원 안팎이 추가됩니다. 같은 가습량이면 초음파·자연기화식이 전기요금 부담이 훨씬 적습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#eef3f9;
+    --card:#ffffff;
+    --ink:#0f2033;
+    --ink-2:#33475e;
+    --sub:#64788e;
+    --line:#e2e9f2;
+    --brand:#155e9c;
+    --brand-2:#0d2a4a;
+    --accent:#f4820b;
+    --accent-soft:#fff2e0;
+    --ok:#0f7a55;
+    --ok-soft:#e6f6ef;
+    --warn:#c2410c;
+    --warn-soft:#ffede4;
+    --radius:18px;
+    --shadow:0 1px 2px rgba(15,32,51,.05), 0 8px 24px -12px rgba(15,32,51,.18);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1200px 400px at 50% -160px, #dce9f8 0%, rgba(220,233,248,0) 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",Roboto,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    padding:0 0 env(safe-area-inset-bottom);
+  }
+  .wrap{max-width:560px;margin:0 auto;padding:22px 16px 40px}
+  a{color:var(--brand)}
+
+  /* header */
+  header.top{text-align:center;padding:6px 0 18px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:6px;
+    background:#fff;border:1px solid var(--line);color:var(--brand);
+    font-size:12.5px;font-weight:700;letter-spacing:-.01em;
+    padding:5px 11px;border-radius:999px;box-shadow:var(--shadow);
+  }
+  h1{
+    font-size:27px;line-height:1.28;letter-spacing:-.03em;margin:14px 0 8px;font-weight:800;
+  }
+  h1 .bolt{color:var(--accent)}
+  header.top p.lead{margin:0;color:var(--sub);font-size:14.5px;letter-spacing:-.01em}
+
+  /* cards */
+  .card{
+    background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:18px 18px 20px;margin:0 0 14px;border:1px solid rgba(255,255,255,.7);
+  }
+  .card-h{display:flex;align-items:center;gap:9px;margin:0 0 14px}
+  .step{
+    flex:0 0 auto;width:23px;height:23px;border-radius:8px;background:var(--brand-2);color:#fff;
+    font-size:12.5px;font-weight:800;display:grid;place-items:center;
+  }
+  .card-h h2{font-size:16.5px;margin:0;font-weight:750;letter-spacing:-.02em}
+  .card-h .hint{margin-left:auto;font-size:12px;color:var(--sub)}
+
+  /* usage input */
+  .bigval{display:flex;align-items:baseline;justify-content:center;gap:6px;margin:2px 0 4px}
+  .bigval output{font-size:44px;font-weight:800;letter-spacing:-.045em;font-variant-numeric:tabular-nums;line-height:1.05}
+  .bigval .unit{font-size:16px;font-weight:700;color:var(--sub)}
+
+  input[type=range]{
+    -webkit-appearance:none;appearance:none;width:100%;height:30px;background:transparent;margin:0;cursor:pointer;
+  }
+  input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:99px;background:linear-gradient(90deg,#cfe0f2,#e7eef7)}
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid var(--brand);
+    box-shadow:0 2px 8px rgba(21,94,76,.28);margin-top:-9px;
+  }
+  input[type=range]::-moz-range-track{height:8px;border-radius:99px;background:#dfe8f3}
+  input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid var(--brand);box-shadow:0 2px 8px rgba(21,94,76,.28)}
+  input[type=range]:focus-visible{outline:2px solid var(--brand);outline-offset:6px;border-radius:99px}
+  .scale{display:flex;justify-content:space-between;font-size:11.5px;color:#93a5b8;margin:2px 2px 12px;font-variant-numeric:tabular-nums}
+
+  .presets{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .presets button{
+    font:inherit;font-size:13px;line-height:1.3;font-weight:650;color:var(--ink-2);
+    background:#f6f9fd;border:1px solid var(--line);border-radius:12px;padding:9px 4px;cursor:pointer;
+    transition:.15s ease;
+  }
+  .presets button b{display:block;font-size:11.5px;font-weight:600;color:var(--sub);margin-top:1px}
+  .presets button[aria-pressed=true]{background:#eaf3ff;border-color:#9cc4ef;color:var(--brand);box-shadow:inset 0 0 0 1px #bcd8f6}
+  .presets button[aria-pressed=true] b{color:var(--brand)}
+
+  .tierline{
+    margin-top:12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    background:#f7fafd;border:1px dashed var(--line);border-radius:12px;padding:9px 11px;
+    font-size:12.5px;color:var(--ink-2);
+  }
+  .tierline .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:0 0 auto}
+  .tierline strong{color:var(--ink)}
+
+  /* appliances */
+  .grid-app{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .app{
+    position:relative;font:inherit;text-align:left;cursor:pointer;
+    background:#f8fafd;border:1.5px solid var(--line);border-radius:14px;padding:10px 11px;
+    display:flex;flex-direction:column;gap:2px;transition:.15s ease;color:inherit;
+  }
+  .app .nm{font-size:13.5px;font-weight:700;letter-spacing:-.02em}
+  .app .w{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+  .app[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 2px 10px -4px rgba(244,130,11,.5)}
+  .app[aria-pressed=true] .w{color:#a3500a}
+  .app[aria-pressed=true]::after{
+    content:"";position:absolute;top:9px;right:9px;width:7px;height:7px;border-radius:50%;background:var(--accent);
+  }
+  .app.wide{grid-column:1 / -1}
+
+  .custom-row{display:none;align-items:center;gap:8px;margin-top:10px;background:#f8fafd;border:1px solid var(--line);border-radius:12px;padding:9px 11px}
+  .custom-row.show{display:flex}
+  .custom-row label{font-size:13px;font-weight:650;color:var(--ink-2)}
+  .custom-row input[type=number]{
+    width:96px;margin-left:auto;font:inherit;font-size:15px;font-weight:700;text-align:right;
+    padding:6px 9px;border:1px solid #cfdbe8;border-radius:9px;background:#fff;color:var(--ink);
+    font-variant-numeric:tabular-nums;
+  }
+  .custom-row .unit{font-size:13px;color:var(--sub);font-weight:600}
+
+  .slider-block{margin-top:16px}
+  .slabel{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:2px}
+  .slabel span{font-size:13.5px;font-weight:650;color:var(--ink-2)}
+  .slabel output{font-size:17px;font-weight:800;color:var(--brand);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+
+  .days-row{display:flex;align-items:center;gap:8px;margin-top:14px;background:#f8fafd;border:1px solid var(--line);border-radius:12px;padding:9px 11px}
+  .days-row label{font-size:13.5px;font-weight:650;color:var(--ink-2)}
+  .days-row input{
+    width:78px;margin-left:auto;font:inherit;font-size:15px;font-weight:700;text-align:right;
+    padding:6px 9px;border:1px solid #cfdbe8;border-radius:9px;background:#fff;color:var(--ink);
+    font-variant-numeric:tabular-nums;
+  }
+  .days-row .unit{font-size:13px;color:var(--sub);font-weight:600}
+
+  .sumline{
+    margin-top:14px;font-size:13px;color:var(--ink-2);background:#eff6ff;border-radius:12px;padding:10px 12px;
+    display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  }
+  .sumline b{font-variant-numeric:tabular-nums;color:var(--brand)}
+
+  /* result */
+  .card.result{padding:0;overflow:hidden;border:none;box-shadow:0 12px 34px -14px rgba(13,42,74,.45)}
+  .res-head{
+    background:linear-gradient(150deg,#0d2a4a 0%,#154a7a 55%,#1b6099 100%);
+    color:#fff;padding:20px 20px 22px;position:relative;overflow:hidden;
+  }
+  .res-head::after{
+    content:"";position:absolute;right:-40px;top:-50px;width:180px;height:180px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,176,32,.35),rgba(255,176,32,0) 70%);
+  }
+  .res-head .cap{font-size:13px;font-weight:650;color:#b9d2ea;letter-spacing:-.01em}
+  .res-head .amount{display:flex;align-items:baseline;gap:4px;margin:6px 0 2px;position:relative;z-index:1}
+  .res-head .amount .sign{font-size:24px;font-weight:700;color:#ffcf7a}
+  .res-head .amount output{font-size:46px;font-weight:850;letter-spacing:-.045em;line-height:1.05;font-variant-numeric:tabular-nums}
+  .res-head .amount .won{font-size:17px;font-weight:700;color:#d7e6f6}
+  .res-head .sub{font-size:12.5px;color:#a9c4dd;position:relative;z-index:1}
+  .tier-badge{
+    display:inline-flex;align-items:center;gap:6px;margin-top:12px;position:relative;z-index:1;
+    font-size:12.5px;font-weight:750;letter-spacing:-.01em;padding:6px 11px;border-radius:999px;
+  }
+  .tier-badge.warn{background:#ffd9c2;color:#8a2f06}
+  .tier-badge.ok{background:rgba(255,255,255,.16);color:#eaf4ff;border:1px solid rgba(255,255,255,.24)}
+  .tier-badge.none{background:rgba(255,255,255,.14);color:#eaf4ff}
+
+  .res-body{padding:18px 20px 20px;background:#fff}
+
+  .bars{margin:0 0 16px}
+  .bar-row{margin-bottom:12px}
+  .bar-top{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:var(--sub);margin-bottom:5px}
+  .bar-top b{font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .bar{height:12px;border-radius:99px;background:#eef3f9;overflow:hidden}
+  .bar > i{display:block;height:100%;border-radius:99px;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+  .bar-row.before .bar > i{background:linear-gradient(90deg,#9db6cf,#7f9fbe)}
+  .bar-row.after .bar > i{background:linear-gradient(90deg,#f7a03c,#ef6c1a)}
+
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+  .stat{background:#f7fafd;border:1px solid var(--line);border-radius:12px;padding:9px 8px;text-align:center}
+  .stat .k{font-size:11.5px;color:var(--sub);font-weight:600;letter-spacing:-.01em}
+  .stat .v{font-size:14.5px;font-weight:800;letter-spacing:-.03em;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .stat.add{background:var(--accent-soft);border-color:#ffdcb4}
+  .stat.add .v{color:#b4520a}
+
+  .tip{
+    display:flex;gap:9px;align-items:flex-start;background:var(--ok-soft);border-radius:12px;padding:11px 12px;
+    font-size:13px;color:#0b5c41;line-height:1.5;margin:0 0 4px;
+  }
+  .tip .ico{flex:0 0 auto;font-size:14px;line-height:1.35}
+  .tip b{font-variant-numeric:tabular-nums}
+  .tip.warn{background:var(--warn-soft);color:#8a2f06}
+
+  details.breakdown{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+  details.breakdown summary{
+    cursor:pointer;font-size:13px;font-weight:700;color:var(--brand);list-style:none;display:flex;align-items:center;gap:6px;
+  }
+  details.breakdown summary::-webkit-details-marker{display:none}
+  details.breakdown summary::before{content:"▸";transition:.2s;display:inline-block}
+  details.breakdown[open] summary::before{transform:rotate(90deg)}
+  table.bt{width:100%;border-collapse:collapse;margin-top:10px;font-size:12.5px;font-variant-numeric:tabular-nums}
+  table.bt th,table.bt td{padding:6px 4px;border-bottom:1px solid #f0f4f9;text-align:right}
+  table.bt th:first-child,table.bt td:first-child{text-align:left;color:var(--ink-2);font-weight:600}
+  table.bt thead th{font-size:11.5px;color:var(--sub);font-weight:650;border-bottom:1px solid var(--line)}
+  table.bt tr.total td{font-weight:800;border-bottom:none;padding-top:9px;color:var(--ink)}
+  table.bt td.delta{color:#b4520a;font-weight:700}
+
+  /* footer content */
+  .card.soft{background:linear-gradient(180deg,#fff,#fbfdff)}
+  .post-link{
+    display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;transition:.15s;
+  }
+  .post-link:active{transform:scale(.99)}
+  .post-link .thumb{
+    flex:0 0 46px;height:46px;border-radius:11px;display:grid;place-items:center;font-size:22px;
+    background:linear-gradient(150deg,#e8f1fb,#d9e8f8);
+  }
+  .post-link .txt{min-width:0}
+  .post-link .txt b{display:block;font-size:13.5px;font-weight:750;letter-spacing:-.02em;line-height:1.35}
+  .post-link .txt span{font-size:12px;color:var(--sub)}
+  .post-link .go{margin-left:auto;color:#9cb0c5;font-size:18px;flex:0 0 auto}
+
+  .prod{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-top:9px;background:#fff;position:relative}
+  .prod .tag{font-size:10.5px;font-weight:800;color:#fff;background:var(--accent);border-radius:6px;padding:2px 6px;letter-spacing:.02em;vertical-align:2px;margin-right:6px}
+  .prod .nm{font-size:13.5px;font-weight:700;letter-spacing:-.02em;line-height:1.4}
+  .prod .meta{font-size:12px;color:var(--sub);margin-top:2px}
+  .prod .cta{font-size:12.5px;font-weight:750;color:var(--brand);margin-top:6px;display:inline-block}
+  .disclosure{font-size:11.5px;color:#8296ab;line-height:1.55;margin:12px 0 0;letter-spacing:-.01em}
+
+  .faq details{border-bottom:1px solid var(--line);padding:11px 0}
+  .faq details:last-of-type{border-bottom:none}
+  .faq summary{cursor:pointer;font-size:14px;font-weight:700;letter-spacing:-.02em;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"Q";flex:0 0 auto;color:var(--brand);font-weight:850}
+  .faq p{margin:8px 0 0 22px;font-size:13px;color:var(--ink-2);line-height:1.62}
+
+  .basis{font-size:12.5px;color:var(--ink-2);line-height:1.7}
+  .basis h3{font-size:13px;margin:14px 0 6px;color:var(--ink);letter-spacing:-.02em}
+  .basis h3:first-child{margin-top:0}
+  .basis ul{margin:0;padding-left:16px}
+  .basis li{margin:3px 0}
+  .basis table{width:100%;border-collapse:collapse;font-size:12px;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+  .basis th,.basis td{border-bottom:1px solid #eef3f9;padding:5px 3px;text-align:right}
+  .basis th:first-child,.basis td:first-child{text-align:left}
+  .basis thead th{color:var(--sub);font-weight:650}
+  footer.legal{text-align:center;font-size:11.5px;color:#93a5b8;margin-top:22px;line-height:1.7}
+  footer.legal a{color:#7d93a9;text-decoration:none}
+
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  @media (max-width:360px){
+    h1{font-size:24px}
+    .bigval output{font-size:38px}
+    .res-head .amount output{font-size:38px}
+    .stat .v{font-size:13px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <span class="eyebrow">⚡ 2026년 한전 주택용 저압 기준</span>
+    <h1><span class="bolt">겨울</span> 전기요금 계산기</h1>
+    <p class="lead">보조난방 가전 하나로 얼마나 더 나올까?<br>누진 단계까지 함께 계산합니다.</p>
+  </header>
+
+  <!-- 1. 사용량 -->
+  <section class="card" aria-labelledby="h-usage">
+    <div class="card-h">
+      <span class="step" aria-hidden="true">1</span>
+      <h2 id="h-usage">평소 한 달 전력 사용량</h2>
+      <span class="hint">고지서의 사용량</span>
+    </div>
+
+    <div class="bigval">
+      <output id="baseOut" for="baseKwh" aria-live="polite">350</output>
+      <span class="unit">kWh</span>
+    </div>
+
+    <label class="sr-only" for="baseKwh">평소 한 달 전력 사용량 (kWh)</label>
+    <input type="range" id="baseKwh" min="0" max="800" step="10" value="350" aria-describedby="tierLine">
+    <div class="scale" aria-hidden="true"><span>0</span><span>200</span><span>400</span><span>600</span><span>800</span></div>
+
+    <div class="presets" role="group" aria-label="가구원 수별 평균 사용량">
+      <button type="button" data-kwh="180">1인 가구<b>180kWh</b></button>
+      <button type="button" data-kwh="260">2인 가구<b>260kWh</b></button>
+      <button type="button" data-kwh="350">3~4인 가구<b>350kWh</b></button>
+    </div>
+
+    <p class="tierline" id="tierLine"><span class="dot" aria-hidden="true"></span><span id="tierText">현재 2단계 · 3단계까지 50kWh 남음</span></p>
+  </section>
+
+  <!-- 2. 가전 -->
+  <section class="card" aria-labelledby="h-app">
+    <div class="card-h">
+      <span class="step" aria-hidden="true">2</span>
+      <h2 id="h-app">추가할 겨울 가전</h2>
+      <span class="hint">하나만 고르세요</span>
+    </div>
+
+    <div class="grid-app" id="apps" role="group" aria-label="추가할 가전 선택">
+      <button type="button" class="app" data-name="전기요" data-w="120" aria-pressed="false">
+        <span class="nm">전기요</span><span class="w">120W · 발밑 보온</span>
+      </button>
+      <button type="button" class="app" data-name="카본 히터" data-w="800" aria-pressed="false">
+        <span class="nm">카본 히터</span><span class="w">800W · 국소 난방</span>
+      </button>
+      <button type="button" class="app" data-name="미니 PTC 온풍기" data-w="500" aria-pressed="true">
+        <span class="nm">미니 PTC 온풍기</span><span class="w">500W · 원룸·서재</span>
+      </button>
+      <button type="button" class="app" data-name="대형 팬 온풍기" data-w="1800" aria-pressed="false">
+        <span class="nm">대형 팬 온풍기</span><span class="w">1,800W · 거실</span>
+      </button>
+      <button type="button" class="app" data-name="가열식 가습기" data-w="400" aria-pressed="false">
+        <span class="nm">가열식 가습기</span><span class="w">400W · 끓는 물</span>
+      </button>
+      <button type="button" class="app" data-name="초음파 가습기" data-w="30" aria-pressed="false">
+        <span class="nm">초음파 가습기</span><span class="w">30W · 저소비</span>
+      </button>
+      <button type="button" class="app wide" id="customBtn" data-name="직접 입력" data-w="0" aria-pressed="false">
+        <span class="nm">직접 입력</span><span class="w">제품 라벨의 소비전력을 적어 주세요</span>
+      </button>
+    </div>
+
+    <div class="custom-row" id="customRow">
+      <label for="customW">소비전력</label>
+      <input type="number" id="customW" min="1" max="5000" step="10" value="1000" inputmode="numeric" aria-label="직접 입력 소비전력 (W)">
+      <span class="unit">W</span>
+    </div>
+
+    <div class="slider-block">
+      <div class="slabel">
+        <span>하루 사용 시간</span>
+        <output id="hoursOut" for="hours" aria-live="polite">4시간</output>
+      </div>
+      <label class="sr-only" for="hours">하루 사용 시간</label>
+      <input type="range" id="hours" min="1" max="12" step="1" value="4">
+      <div class="scale" aria-hidden="true"><span>1시간</span><span>6시간</span><span>12시간</span></div>
+    </div>
+
+    <div class="days-row">
+      <label for="days">한 달 사용 일수</label>
+      <input type="number" id="days" min="1" max="31" step="1" value="30" inputmode="numeric">
+      <span class="unit">일</span>
+    </div>
+
+    <p class="sumline">
+      <span>월 추가 사용량 <b id="addedKwh">60.0 kWh</b></span>
+      <span>합계 <b id="totalKwh">410 kWh</b></span>
+    </p>
+  </section>
+
+  <!-- 3. 결과 -->
+  <section class="card result" aria-labelledby="h-res">
+    <div class="res-head">
+      <p class="cap" id="h-res">가전 추가 후 늘어나는 전기요금</p>
+      <div class="amount">
+        <span class="sign" aria-hidden="true">+</span>
+        <output id="addedCost" aria-live="polite">22,930</output>
+        <span class="won">원</span>
+      </div>
+      <p class="sub" id="resSub">한 달(30일) 기준 · 부가세·기금 포함</p>
+      <span class="tier-badge warn" id="tierBadge">2단계 → 3단계 진입!</span>
+    </div>
+
+    <div class="res-body">
+      <div class="bars" aria-hidden="true">
+        <div class="bar-row before">
+          <div class="bar-top"><span>지금 (350kWh)</span><b id="barBeforeVal">70,640원</b></div>
+          <div class="bar"><i id="barBefore" style="width:100%"></i></div>
+        </div>
+        <div class="bar-row after">
+          <div class="bar-top"><span>가전 추가 후 (410kWh)</span><b id="barAfterVal">93,570원</b></div>
+          <div class="bar"><i id="barAfter" style="width:100%"></i></div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="k">기존 요금</div><div class="v" id="statBefore">70,640원</div></div>
+        <div class="stat"><div class="k">추가 후</div><div class="v" id="statAfter">93,570원</div></div>
+        <div class="stat add"><div class="k">추가분</div><div class="v" id="statAdd">+22,930원</div></div>
+      </div>
+
+      <p class="tip" id="tip"><span class="ico" aria-hidden="true">💡</span><span id="tipText">하루 사용을 1시간 줄이면 한 달 약 <b>11,330원</b> 아낄 수 있습니다.</span></p>
+
+      <details class="breakdown">
+        <summary>요금 계산 내역 보기</summary>
+        <table class="bt">
+          <thead>
+            <tr><th scope="col">항목</th><th scope="col">지금</th><th scope="col">추가 후</th><th scope="col">차이</th></tr>
+          </thead>
+          <tbody id="breakdownBody"></tbody>
+        </table>
+      </details>
+    </div>
+  </section>
+
+  <!-- 관련 글 -->
+  <section class="card soft" aria-labelledby="h-post">
+    <div class="card-h"><span class="step" aria-hidden="true" style="background:#0f7a55">✓</span><h2 id="h-post">같이 보면 좋은 글</h2></div>
+    <a class="post-link" href="https://blog.naver.com/smartpickkr/224496817978" target="_blank" rel="noopener">
+      <span class="thumb" aria-hidden="true">📄</span>
+      <span class="txt">
+        <b>겨울철 난방비 아끼는 가습기·보조난방 가전 선택법</b>
+        <span>소비전력·전기요금 비교 · 스마트픽 생활연구소</span>
+      </span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+
+    <h3 style="font-size:13px;margin:16px 0 0;color:var(--sub);font-weight:700;letter-spacing:-.02em">이 계산기로 따져 본 제품</h3>
+    <a class="prod" href="https://link.coupang.com/a/i4mG0lJnJ6" target="_blank" rel="sponsored nofollow noopener">
+      <span class="nm"><span class="tag">추천</span>홈플래닛 초음파 가습기 4L (RD210)</span>
+      <span class="meta">초음파식 · 30W 수준 · 하루 8시간 써도 월 7kWh 안팎</span>
+      <span class="cta">쿠팡에서 보기 ›</span>
+    </a>
+    <a class="prod" href="https://link.coupang.com/a/i4mKK172rs" target="_blank" rel="sponsored nofollow noopener">
+      <span class="nm"><span class="tag">추천</span>시프이컴 PTC 미니 온풍기 500W (CIF-FH04W)</span>
+      <span class="meta">미니 PTC · 500W · 위 계산기의 '미니 PTC 온풍기'와 같은 급</span>
+      <span class="cta">쿠팡에서 보기 ›</span>
+    </a>
+    <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 상품 가격·구성은 판매 페이지 기준으로 확인해 주세요.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="card faq" aria-labelledby="h-faq">
+    <div class="card-h"><span class="step" aria-hidden="true">?</span><h2 id="h-faq">자주 묻는 질문</h2></div>
+    <details>
+      <summary>온풍기 1,800W를 하루 4시간 한 달 쓰면 얼마나 오르나요?</summary>
+      <p>1,800W × 4시간 × 30일 = 216kWh가 추가됩니다. 이미 2단계 구간이라면 3단계로 넘어가면서 기본요금이 1,600원에서 7,300원으로 오르고, 넘어간 사용분에는 307.3원/kWh가 적용돼 체감 인상이 큽니다. 위 계산기에 평소 사용량을 넣으면 정확한 금액이 나옵니다.</p>
+    </details>
+    <details>
+      <summary>누진제는 전체 사용량에 3단계 단가가 매겨지나요?</summary>
+      <p>아닙니다. 전력량요금은 구간별로 나눠 계산합니다. 400kWh를 쓰면 처음 200kWh는 120.0원, 나머지 200kWh는 214.6원입니다. 다만 기본요금은 그 달 사용량이 속한 단계의 금액 하나가 붙기 때문에, 400kWh를 조금 넘기면 기본요금이 5,700원 뛰는 것이 가장 큰 차이입니다.</p>
+    </details>
+    <details>
+      <summary>가열식 가습기와 초음파 가습기, 전기요금 차이가 큰가요?</summary>
+      <p>큽니다. 가열식은 300~600W, 초음파식은 25~60W 수준입니다. 400W 가열식 가습기를 하루 8시간 한 달 쓰면 96kWh로 2단계 기준 약 3만 원 안팎이 추가됩니다. 같은 가습량이라면 초음파·자연기화식이 전기요금 부담이 훨씬 적습니다.</p>
+    </details>
+  </section>
+
+  <!-- 계산 기준 -->
+  <section class="card" aria-labelledby="h-basis">
+    <div class="card-h"><span class="step" aria-hidden="true">i</span><h2 id="h-basis">계산 기준과 한계</h2></div>
+    <div class="basis">
+      <h3>2026년 한국전력 주택용 전력(저압) · 기타 계절(7~8월 제외)</h3>
+      <table>
+        <thead><tr><th>구간</th><th>기본요금</th><th>전력량요금</th></tr></thead>
+        <tbody>
+          <tr><td>1단계 200kWh 이하</td><td>910원</td><td>120.0원/kWh</td></tr>
+          <tr><td>2단계 201~400kWh</td><td>1,600원</td><td>214.6원/kWh</td></tr>
+          <tr><td>3단계 400kWh 초과</td><td>7,300원</td><td>307.3원/kWh</td></tr>
+        </tbody>
+      </table>
+      <p style="margin:8px 0 0">+ 기후환경요금 9.0원/kWh, 연료비조정요금 +5.0원/kWh(2026년 4분기) → 부가세 10%(원 미만 절사), 전력산업기반기금 2.7%(10원 미만 절사) → 합계 10원 미만 절사.</p>
+
+      <h3>반영하지 않은 것</h3>
+      <ul>
+        <li>아파트 단일·종합계약(고압) 요금, 일반용·산업용 요금</li>
+        <li>복지할인·대가족 할인, TV 수신료, 검침일 기준 일할 계산</li>
+        <li>7~8월 하계 누진구간 완화(300·450kWh) — 이 계산기는 겨울 기준입니다</li>
+        <li>12~2월 1,000kWh 초과분의 슈퍼유저 요금(736.2원/kWh)</li>
+      </ul>
+      <p style="margin:8px 0 0;color:var(--sub);font-size:12px">같은 사용량이라도 실제 고지서와 수십 원~수백 원 차이가 날 수 있습니다. 정확한 금액은 한전ON 또는 고객센터(국번 없이 123)에서 확인하세요. 연료비조정요금은 분기마다 바뀝니다.</p>
+    </div>
+  </section>
+
+  <footer class="legal">
+    <p>스마트픽 생활연구소 · <a href="https://blog.naver.com/smartpickkr" target="_blank" rel="noopener">blog.naver.com/smartpickkr</a><br>
+    본 계산기는 참고용 추정치이며 한국전력공사와 무관합니다.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // ---- 요금 상수 (2026년 한전 주택용 저압·기타 계절) ----
+  var BASE   = [910, 1600, 7300];
+  var ENERGY = [120.0, 214.6, 307.3];
+  var CAP    = [200, 400];
+  var CLIMATE = 9.0;
+  var FUEL    = 5.0;
+  var VAT_RATE  = 0.10;
+  var FUND_RATE = 0.027;
+
+  function floorTo(n, unit){ return Math.floor(n / unit) * unit; }
+
+  function tierOf(kwh){
+    if (kwh <= CAP[0]) return 0;
+    if (kwh <= CAP[1]) return 1;
+    return 2;
+  }
+
+  function calc(kwh){
+    kwh = Math.max(0, Math.round(kwh * 10) / 10);
+    var t = tierOf(kwh);
+    var b1 = Math.min(kwh, CAP[0]);
+    var b2 = Math.min(Math.max(kwh - CAP[0], 0), CAP[1] - CAP[0]);
+    var b3 = Math.max(kwh - CAP[1], 0);
+    var energy  = b1 * ENERGY[0] + b2 * ENERGY[1] + b3 * ENERGY[2];
+    var climate = kwh * CLIMATE;
+    var fuel    = kwh * FUEL;
+    var base    = kwh > 0 ? BASE[t] : 0;
+    var sub     = base + energy + climate + fuel;
+    var fund    = floorTo(sub * FUND_RATE, 10);
+    var vat     = Math.floor(sub * VAT_RATE);
+    var total   = floorTo(sub + fund + vat, 10);
+    return {
+      kwh: kwh, tier: t, base: base, energy: energy, climate: climate, fuel: fuel,
+      sub: sub, fund: fund, vat: vat, total: total
+    };
+  }
+
+  function won(n){ return Math.round(n).toLocaleString('ko-KR'); }
+  function wonU(n){ return won(n) + '원'; }
+  function fmtKwh(n){
+    var v = Math.round(n * 10) / 10;
+    return (v % 1 === 0 ? v.toFixed(0) : v.toFixed(1));
+  }
+
+  // ---- 상태 ----
+  var state = { baseKwh: 350, watts: 500, name: '미니 PTC 온풍기', hours: 4, days: 30 };
+
+  // ---- 요소 ----
+  var $ = function(id){ return document.getElementById(id); };
+  var base = $('baseKwh'), baseOut = $('baseOut');
+  var apps = Array.prototype.slice.call(document.querySelectorAll('.app'));
+  var customRow = $('customRow'), customW = $('customW'), customBtn = $('customBtn');
+  var hours = $('hours'), hoursOut = $('hoursOut'), days = $('days');
+
+  var el = {
+    addedKwh: $('addedKwh'), totalKwh: $('totalKwh'),
+    addedCost: $('addedCost'), resSub: $('resSub'), tierBadge: $('tierBadge'),
+    barBefore: $('barBefore'), barAfter: $('barAfter'),
+    barBeforeVal: $('barBeforeVal'), barAfterVal: $('barAfterVal'),
+    statBefore: $('statBefore'), statAfter: $('statAfter'), statAdd: $('statAdd'),
+    tip: $('tip'), tipText: $('tipText'), breakdownBody: $('breakdownBody'),
+    tierText: $('tierText')
+  };
+
+  function currentWatts(){
+    if (customBtn.getAttribute('aria-pressed') === 'true'){
+      var w = parseFloat(customW.value);
+      return isFinite(w) && w > 0 ? Math.min(w, 5000) : 0;
+    }
+    return state.watts;
+  }
+
+  function render(){
+    var baseKwh = parseFloat(base.value) || 0;
+    var h = parseFloat(hours.value) || 0;
+    var d = Math.max(1, Math.min(31, parseFloat(days.value) || 30));
+    var w = currentWatts();
+
+    state.baseKwh = baseKwh;
+    state.hours = h;
+    state.days = d;
+
+    var addedKwh = (w * h * d) / 1000;
+    var totalKwh = baseKwh + addedKwh;
+
+    var before = calc(baseKwh);
+    var after  = calc(totalKwh);
+    var diff   = after.total - before.total;
+
+    // 사용량 표시
+    baseOut.textContent = won(baseKwh);
+    hoursOut.textContent = h + '시간';
+    el.addedKwh.textContent = fmtKwh(addedKwh) + ' kWh';
+    el.totalKwh.textContent = fmtKwh(totalKwh) + ' kWh';
+
+    // 결과
+    el.addedCost.textContent = won(diff);
+    el.resSub.textContent = '한 달(' + d + '일) 기준 · 부가세·기금 포함';
+
+    var t0 = before.tier, t1 = after.tier;
+    if (addedKwh <= 0){
+      el.tierBadge.className = 'tier-badge none';
+      el.tierBadge.textContent = '가전을 고르면 계산됩니다';
+    } else if (t1 > t0){
+      el.tierBadge.className = 'tier-badge warn';
+      el.tierBadge.textContent = (t0 + 1) + '단계 → ' + (t1 + 1) + '단계 진입!';
+    } else {
+      el.tierBadge.className = 'tier-badge ok';
+      el.tierBadge.textContent = (t1 + 1) + '단계 유지';
+    }
+
+    // 막대
+    var max = Math.max(before.total, after.total, 1);
+    el.barBefore.style.width = Math.max(before.total / max * 100, 2) + '%';
+    el.barAfter.style.width  = Math.max(after.total / max * 100, 2) + '%';
+    el.barBeforeVal.textContent = wonU(before.total);
+    el.barAfterVal.textContent  = wonU(after.total);
+    el.statBefore.textContent = wonU(before.total);
+    el.statAfter.textContent  = wonU(after.total);
+    el.statAdd.textContent = (diff >= 0 ? '+' : '−') + won(Math.abs(diff)) + '원';
+
+    // 누진 안내
+    if (baseKwh < CAP[0]){
+      el.tierText.textContent = '현재 1단계 · 2단계까지 ' + Math.ceil(CAP[0] - baseKwh) + 'kWh 남음';
+    } else if (baseKwh < CAP[1]){
+      el.tierText.textContent = '현재 2단계 · 3단계까지 ' + Math.ceil(CAP[1] - baseKwh) + 'kWh 남음';
+    } else {
+      el.tierText.textContent = '현재 3단계 · 기본요금 ' + won(BASE[2]) + '원 적용';
+    }
+
+    // 팁: 1시간 줄였을 때
+    var less = calc(baseKwh + (w * Math.max(h - 1, 0) * d) / 1000);
+    var save = after.total - less.total;
+    el.tip.className = 'tip';
+    if (t1 > t0){
+      el.tip.className = 'tip warn';
+      el.tipText.innerHTML = '누진 단계를 넘어서면 기본요금까지 올라갑니다. 하루 1시간만 줄여도 월 <b>' +
+        won(Math.max(save, 0)) + '원</b> 아낄 수 있어요.';
+    } else if (h > 1 && save > 0){
+      el.tipText.innerHTML = '하루 사용을 1시간 줄이면 한 달 약 <b>' + won(save) + '원</b> 아낄 수 있습니다.';
+    } else {
+      el.tipText.innerHTML = '하루 1시간만 줄여도 누진 단계 진입을 막을 수 있습니다.';
+    }
+
+    // 내역
+    var rows = [
+      ['기본요금', before.base, after.base],
+      ['전력량요금', before.energy, after.energy],
+      ['기후환경요금', before.climate, after.climate],
+      ['연료비조정요금', before.fuel, after.fuel],
+      ['부가가치세 10%', before.vat, after.vat],
+      ['전력산업기반기금 2.7%', before.fund, after.fund]
+    ];
+    var html = '';
+    rows.forEach(function(r){
+      var d2 = r[2] - r[1];
+      html += '<tr><td>' + r[0] + '</td><td>' + won(r[1]) + '</td><td>' + won(r[2]) +
+              '</td><td class="delta">' + (d2 > 0 ? '+' : '') + won(d2) + '</td></tr>';
+    });
+    html += '<tr class="total"><td>청구 예상액</td><td>' + won(before.total) + '</td><td>' +
+            won(after.total) + '</td><td class="delta">+' + won(diff) + '</td></tr>';
+    el.breakdownBody.innerHTML = html;
+
+    // 프리셋 선택 표시
+    presetBtns.forEach(function(b){
+      b.setAttribute('aria-pressed', String(parseFloat(b.dataset.kwh) === baseKwh));
+    });
+  }
+
+  // ---- 이벤트 ----
+  base.addEventListener('input', render);
+
+  var presetBtns = Array.prototype.slice.call(document.querySelectorAll('.presets button'));
+  presetBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      base.value = b.dataset.kwh;
+      render();
+    });
+  });
+
+  apps.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      apps.forEach(function(o){ o.setAttribute('aria-pressed', 'false'); });
+      btn.setAttribute('aria-pressed', 'true');
+      state.watts = parseFloat(btn.dataset.w) || 0;
+      state.name = btn.dataset.name;
+      customRow.classList.toggle('show', btn === customBtn);
+      if (btn === customBtn) customW.focus();
+      render();
+    });
+  });
+
+  customW.addEventListener('input', render);
+  hours.addEventListener('input', render);
+  days.addEventListener('input', render);
+  days.addEventListener('blur', function(){
+    var v = parseFloat(days.value);
+    if (!isFinite(v) || v < 1) days.value = 30;
+    if (v > 31) days.value = 31;
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
