@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>viewport check</title>
+<style>body{margin:0;font:13px sans-serif;display:flex;gap:10px;padding:10px;background:#888;align-items:flex-start}
+iframe{border:0;background:#fff;height:900px}</style></head>
+<body>
+<iframe id="w360" src="/" width="360"></iframe>
+<iframe id="w390" src="/" width="390"></iframe>
+<iframe id="w768" src="/" width="768"></iframe>
+<script>
+window.__check = () => ['w360','w390','w768'].map(id => {
+  const f = document.getElementById(id);
+  const d = f.contentDocument;
+  return {id, clientW: d.documentElement.clientWidth, scrollW: d.documentElement.scrollWidth,
+          overflow: d.documentElement.scrollWidth > d.documentElement.clientWidth,
+          docH: d.documentElement.scrollHeight};
+});
+window.addEventListener('load', () => { window.__result = window.__check(); });
+</script>
+</body></html>
